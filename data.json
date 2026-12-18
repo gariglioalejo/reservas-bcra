@@ -2,7 +2,7 @@
   "status": 200,
   "metadata": {
     "resultset": {
-      "count": 7616,
+      "count": 7617,
       "offset": 0,
       "limit": 30
     }
@@ -11,6 +11,10 @@
     {
       "idVariable": 1,
       "detalle": [
+        {
+          "fecha": "2026-12-15",
+          "valor": 50127.0
+        },
         {
           "fecha": "2026-12-14",
           "valor": 49734.0
@@ -126,14 +130,10 @@
         {
           "fecha": "2026-10-27",
           "valor": 50579.0
-        },
-        {
-          "fecha": "2026-10-26",
-          "valor": 50482.0
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-17T17:16:53+00:00",
+  "generatedAt": "2026-12-18T00:53:18+00:00",
   "source": "https://api.bcra.gob.ar/estadisticas/v4.0/monetarias/1?limit=30"
 }
